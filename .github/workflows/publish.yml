@@ -9,6 +9,9 @@ on:
         description: "Version to publish (e.g., 4.13.2)"
         required: false
 
+permissions:
+  contents: read
+
 jobs:
   publish:
     runs-on: ubuntu-latest
